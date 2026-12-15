@@ -77,7 +77,7 @@ To establish the Theory of Entropicity as a rigorous, coherent, and enduring sci
 [![Akord/Arweave Permanent Archive](https://img.shields.io/badge/Akord%2FArweave-Permanent%20Archive-orange)](https://www.arweave.com/)
 
 # Zenodo DOI Badge Strip
-[![DOI: Letter IE](https://img.shields.io/badge/DOI-10.5281/zenodo.20114386-blue)](https://doi.org/10.5281/zenodo.20114386)
+[![DOI: Letter IE](https://img.shields.io/badge/DOI-10.5281/zenodo.25223355-blue)](https://doi.org/10.5281/zenodo.20114386)
 [![DOI: ToE Search‑Query‑Engine](https://img.shields.io/badge/DOI-10.5281/zenodo.20116039-blue)](https://doi.org/10.5281/zenodo.20116039)
 [![DOI: APMaP](https://img.shields.io/badge/DOI-10.17605/OSF.IO/H8WR3-blue)](https://doi.org/10.17605/OSF.IO/H8WR3)
 [![DOI: QIR Certificate](https://img.shields.io/badge/DOI-10.5281/zenodo.22794770-blue)](https://doi.org/10.5281/zenodo.22794770)
