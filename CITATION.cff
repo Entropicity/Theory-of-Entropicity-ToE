@@ -1,0 +1,31 @@
+yaml
+cff-version: 1.2.0
+title: "Theory of Entropicity (ToE): Canonical Archives"
+message: "If you reference or build upon the Theory of Entropicity (ToE) Canonical Archives, please cite this work using the metadata below."
+type: dataset
+authors:
+  - family-names: "Obidi"
+    given-names: "John Onimisi"
+    orcid: "https://orcid.org/0009-0004-3606-3182"
+repository-code: "https://github.com/Entropicity/Theory-of-Entropicity-ToE"
+url: "https://entropicity.github.io/Theory-of-Entropicity-ToE/index.html"
+abstract: >-
+  The Canonical Archives of the Theory of Entropicity (ToE) by John Onimisi Obidi, 
+  formulating entropy as the fundamental physical field of nature and unifying 
+  information geometry, quantum mechanics, realativity, and gravitational dynamics through the 
+  Obidi Action and the Master Entropic Equation (MEE)/Obidi Field Equations (OFE).
+keywords:
+  - "Theory of Entropicity (ToE)"
+  - "John Onimisi Obidi"
+  - "Obidi Action"
+  - "Master Entropic Equation (MEE)"
+  - "Obidi Field Equations (OFE)"
+  - "Entropic Field"
+  - "Information Geometry"
+  - "Fisher-Rao Metric"
+  - "Fubini-Study Metric"
+  - "Theoretical Physics"
+  - "Foundations of Physics"
+license: CC-BY-4.0
+version: 1.0.0
+date-released: "2026-12-14"
